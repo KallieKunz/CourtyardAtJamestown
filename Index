@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Courtyard at Jamestown | Book a Free Tour</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Assisted living in Utah County where safety, compassion, and connection come together. Book a free tour at Courtyard at Jamestown." />
+  <style>
+    :root { --brand:#1f6f4a; --brand2:#f2f8f5; --text:#1f2937; --muted:#6b7280; --accent:#0ea5e9; }
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.5}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    .hero{display:grid;gap:24px;align-items:center;padding:28px 0}
+    @media(min-width:900px){.hero{grid-template-columns:1.2fr 1fr}}
+    .tag{display:inline-block;background:var(--brand2);color:var(--brand);padding:6px 10px;border-radius:999px;font-weight:600;font-size:14px}
+    h1{font-size:clamp(28px,4vw,44px);margin:10px 0 8px}
+    .sub{font-size:18px;color:var(--muted);margin:0 0 14px}
+    .trust{display:flex;gap:12px;flex-wrap:wrap;color:#065f46;font-weight:600}
+    .card{border:1px solid #e5e7eb;border-radius:14px;padding:18px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+    label{display:block;font-weight:600;margin:10px 0 6px}
+    input,select,textarea{width:100%;padding:12px;border:1px solid #d1d5db;border-radius:10px;font-size:16px}
+    button{cursor:pointer;border:0;border-radius:999px;padding:12px 18px;font-weight:700}
+    .btn-primary{background:var(--brand);color:#fff}
+    .btn-link{background:transparent;color:var(--accent);text-decoration:underline;padding:0 2px;border-radius:6px}
+    .grid-3{display:grid;gap:16px}
+    @media(min-width:800px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+    .pill{background:var(--brand2);color:#064e3b;padding:10px 12px;border-radius:12px;font-weight:600}
+    .section{padding:30px 0;border-top:1px solid #f0f2f5}
+    .icons{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 0;color:#047857}
+    .quote{border-left:4px solid var(--brand);padding-left:14px;margin:0}
+    .cta-banner{background:linear-gradient(180deg,#f7fbf9,#eef7f2);padding:24px;border:1px solid #e5efe9;border-radius:16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .footer{color:var(--muted);font-size:14px;padding:24px 0}
+    .imgph{background:#e5efe9;border:1px dashed #a7c4b5;border-radius:14px;display:flex;align-items:center;justify-content:center;height:160px;color:#065f46;font-weight:700}
+    .trustrow{display:flex;gap:12px;flex-wrap:wrap}
+    .trustrow .pill{background:#ecfdf5}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <span class="tag">Courtyard at Jamestown Assisted Living</span>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h1>Experience the Comfort of Courtyard Living</h1>
+        <p class="sub">Where safety, compassion, and connection come together in Utah County.</p>
+        <div class="trustrow">
+          <span class="pill">★★★★★ Families trust Courtyard</span>
+          <span class="pill">Licensed staff on site</span>
+          <span class="pill">Clean private rooms</span>
+        </div>
+        <div style="margin-top:16px; display:flex; gap:12px; flex-wrap:wrap">
+          <button class="btn-primary">Book a Free Tour</button>
+          <a class="btn-link" href="#pricing">Request Pricing &amp; Availability</a>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <form class="card" aria-label="Book a tour">
+        <h2 style="margin:0 0 8px">Reserve Your Tour</h2>
+        <p class="sub" style="margin:0 0 16px">Choose in-person or virtual. No pressure—just answers.</p>
+
+        <label for="name">First &amp; Last Name*</label>
+        <input id="name" type="text" placeholder="Jane Doe" required>
+
+        <label for="email">Email*</label>
+        <input id="email" type="email" placeholder="jane@email.com" required>
+
+        <label for="phone">Phone*</label>
+        <input id="phone" type="tel" placeholder="(555) 555-5555" required>
+
+        <label for="for">Who is the tour for?</label>
+        <select id="for">
+          <option>Parent</option>
+          <option>Loved One</option>
+          <option>Self</option>
+        </select>
+
+        <label for="type">Preferred Tour</label>
+        <select id="type">
+          <option>In-Person</option>
+          <option>Virtual</option>
+        </select>
+
+        <label for="dt">Preferred Date &amp; Time</label>
+        <input id="dt" type="datetime-local">
+
+        <label for="notes">Notes/Questions</label>
+        <textarea id="notes" rows="3" placeholder="Any specific needs we should know?"></textarea>
+
+        <div style="margin-top:14px; display:flex; gap:10px; align-items:center; flex-wrap:wrap">
+          <button type="submit" class="btn-primary">Reserve My Tour</button>
+          <a class="btn-link" href="#faq">Read FAQs</a>
+        </div>
+      </form>
+    </section>
+
+    <!-- WHY CHOOSE -->
+    <section class="section">
+      <h2 style="margin:0 0 10px">Why Families Choose Courtyard</h2>
+      <div class="grid-3" style="margin-top:8px">
+        <div class="card">
+          <h3>24/7 Compassionate Care</h3>
+          <p>Personalized support that preserves dignity and independence.</p>
+        </div>
+        <div class="card">
+          <h3>Community &amp; Activities</h3>
+          <p>Daily events, clubs, music, and socials for meaningful connection.</p>
+        </div>
+        <div class="card">
+          <h3>Dining You’ll Love</h3>
+          <p>Chef-prepared meals with flexible options and friendly service.</p>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:16px">
+        <div class="imgph">Photo Placeholder</div>
+        <div class="imgph">Photo Placeholder</div>
+        <div class="imgph">Photo Placeholder</div>
+      </div>
+    </section>
+
+    <!-- DAY AT COURTYARD -->
+    <section class="section">
+      <h2 style="margin:0 0 10px">A Day at Courtyard</h2>
+      <p class="sub">Morning stretch &rarr; Games &amp; clubs &rarr; Chef-prepared lunch &rarr; Music hour or crafts &rarr; Family visits &rarr; Dinner &rarr; Movie or socials</p>
+      <div class="icons">
+        <span class="pill">Light fitness</span>
+        <span class="pill">Clubs &amp; games</span>
+        <span class="pill">Music &amp; crafts</span>
+        <span class="pill">Courtyard walks</span>
+        <span class="pill">Family time</span>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section">
+      <h2 style="margin:0 0 10px">What Families &amp; Residents Say</h2>
+      <div class="grid-3">
+        <p class="quote">“Courtyard made Mom feel at home from day one. The staff truly cares.” <br><strong>— Carla, daughter of resident</strong></p>
+        <p class="quote">“I have friends, great meals, and freedom to do what I love.” <br><strong>— Sam, resident</strong></p>
+        <p class="quote">“Clean, welcoming, and safe. We finally have peace of mind.” <br><strong>— David, family member</strong></p>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section">
+      <h2 style="margin:0 0 10px">Pricing &amp; Availability</h2>
+      <p class="sub">Transparent options tailored to care needs. We’ll provide a simple, no-pressure overview.</p>
+      <button class="btn-primary">Request Pricing</button>
+      <a class="btn-link" href="#">Talk to a Care Advisor</a>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <h2 style="margin:0 0 10px">Frequently Asked Questions</h2>
+      <details class="card"><summary><strong>What’s included?</strong></summary><p>Meals, housekeeping, activities, and personalized care options depending on needs.</p></details>
+      <details class="card"><summary><strong>Can we try a lunch tour first?</strong></summary><p>Yes—book a tour and we’ll host you for a meal so you can experience our dining and community.</p></details>
+      <details class="card"><summary><strong>Do you offer memory support?</strong></summary><p>We’ll discuss needs and coordinate appropriate memory-support options where applicable.</p></details>
+      <details class="card"><summary><strong>How soon can move-in happen?</strong></summary><p>Often within days. Tell us your timeline and we’ll help make it smooth.</p></details>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="section">
+      <div class="cta-banner">
+        <div style="flex:1; min-width:240px">
+          <h3 style="margin:0 0 6px">See Courtyard at Jamestown for Yourself</h3>
+          <p class="sub" style="margin:0">Discover why families in Provo &amp; Orem choose us.</p>
+        </div>
+        <button class="btn-primary">Book a Free Tour</button>
+        <a class="btn-link" href="#pricing">Request Pricing</a>
+      </div>
+    </section>
+
+    <!-- MAP / CONTACT -->
+    <section class="section">
+      <h2 style="margin:0 0 10px">Visit Us</h2>
+      <div class="imgph" style="height:200px">Map Placeholder</div>
+      <p style="margin:10px 0 0">
+        Courtyard at Jamestown Assisted Living · Utah County<br>
+        <strong>Phone:</strong> (xxx) xxx-xxxx · <strong>Email:</strong> info@courtyardjamestown.com
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    © Courtyard at Jamestown Assisted Living · Licensed staff on site · Equal housing opportunity
+  </footer>
+</body>
+</html>
